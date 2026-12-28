@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trò chơi luyện siêu trí nhớ theo sách Siêu Trí Nhớ Học Đường (Chương 5–8): biến chữ cái, con số, ký hiệu, từ khóa thành hình ảnh. 3 chế độ: Luyện tạo hình ảnh, Học bảng mã, Trắc nghiệm nhanh.">
+  <title>Trò chơi Siêu Trí Nhớ Học Đ</title>ường</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">🟢 LUYỆN TRÍ NHỚ BẰNG TRÒ CHƠI · CHƯƠNG 5–8</div>
+      <h1>🧠 Trò chơi Siêu Trí Nhớ Học Đường</h1>
+      <p class="subtitle">Chữ cái · Con số · K</h1>ý hiệu · Từ khóa → biến thành hình ảnh</p>
+      <div class="stats" aria-label="Thống kê">
+        <div class="stat"><span class="label">Điểm ván (thang 10)</span><span id="statScore" class="value">–</span></div>
+        <div class="stat"><span class="label">Điểm TB</span><span id="statAvg" class="value">–</span></div>
+        <div class="stat"><span class="label">Chuỗi đúng</span><span id="statStreak" class="value">0</span></div>
+        <div class="stat"><span class="label">Thời gian</span><span id="statTime" class="value">00:00</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel" aria-label="Điều khiển">
+      <div class="row">
+        <div class="field">
+          <span>🔵 Bước 1 · Chọn bộ dữ liệu</span>
+          <div class="modes" role="group" aria-label="Bộ dữ liệu">
+            <button class="set-btn active" data-set="chu_cai_viet" type="button">🔤 Ch</span>ữ cái (Việt)</button>
+            <button class="set-btn" data-set="chu_cai_anh" type="button">🔡 Chữ cái (Anh)</button>
+            <button class="set-btn" data-set="so" type="button">🔢 Con số</button>
+            <button class="set-btn" data-set="ky_hieu" type="button">✨ Ký hiệu</button>
+            <button class="set-btn" data-set="tu_khoa" type="button">💡 Từ khóa</button>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <span>🟣 Bước 2 · Chọn chế độ chơi</span>
+          <div class="modes" role="group" aria-label="Chế độ chơi">
+            <button class="mode-btn active" data-mode="tao" type="button">🎨 Luyện</span> tạo hình ảnh</button>
+            <button class="mode-btn" data-mode="hoc" type="button">📖 Học bảng mã</button>
+            <button class="mode-btn" data-mode="trac_nghiem" type="button">⚡ Trắc nghiệm nhanh</button>
+          </div>
+        </div>
+      </div>
+      <div class="row nav-row">
+        <button id="nextBtn" class="btn primary" type="button">▶ Tiếp theo</button>
+        <button id="shuffleBtn" class="btn ghost" type="button">🔀 Trộn lại</button>
+        <button id="soundBtn" class="btn ghost" type="button" aria-pressed="true">🔊 Âm thanh: Bật</button>
+      </div>
+      <div id="hint" class="hint" role="status" aria-live="polite">Chọn bộ dữ liệu rồi bấm “Bắt đầu”.</div>
+      <div class="progress" aria-label="Tiến độ học">
+        <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+        <span id="progressText" class="progress-text">Đã học 0 / 0</span>
+      </div>
+    </section>
+
+    <section id="board" class="board" aria-live="polite" aria-label="Bàn chơi"></section>
+
+    <section id="collection" class="panel collection hidden" aria-label="Bộ sưu tập hình ảnh của tôi">
+      <h2>🟤 Bộ sưu tập hình ảnh của tôi</h2>
+      <p class="collection-note">Mỗi hình ảnh bạn tự gõ được lưu trên máy này để ô</h2>n lại.</p>
+      <div id="collectionList" class="collection-list"></div>
+      <button id="clearCollectionBtn" class="btn ghost" type="button">🗑️ Xóa bộ sưu tập</button>
+    </section>
+
+    <footer class="foot">
+      <p>🟤 Dữ liệu: sách <strong>Siêu Trí Nhớ Học Đường</strong> – Nguyễn Phùng Phong, Chương 5–8 (bản tóm tắt <code</p>>_tom_tat/633583108.md</code>).</strong></p>
+      <p>Chỉ dùng các mã có trong bản tóm tắt; bảng số 00–99 trong sách c</p>òn dài hơn nên trò chơi mới có 37 số.</p>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
